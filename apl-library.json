@@ -1,0 +1,20 @@
+{
+  "name": "blacksheep",
+  "package": "blacksheep",
+  "version": "1.0.0",
+  "title": "مكتبة blacksheep — إطار ويب للغة APL",
+  "description": "إطار ويب. كلمات عربية للغة APL تلف حزمة blacksheep.",
+  "entry": "blacksheep_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blacksheep"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blacksheep"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blacksheep"
+}
